@@ -1,0 +1,6 @@
+[submodule "sources/EduGeyser"]
+	path = sources/EduGeyser
+	url = https://github.com/EduGeyser/EduGeyser.git
+[submodule "sources/EduFloodgate"]
+	path = sources/EduFloodgate
+	url = https://github.com/EduGeyser/EduFloodgate.git
